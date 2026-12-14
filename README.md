@@ -1,6 +1,6 @@
 # Kinin Code
 
-edh.dev-inspired portfolio with a 3D retro computer + CRT terminal hero and scroll transition into 2D sections.
+Portfolio with a 3D retro computer + CRT terminal hero and scroll transition into 2D sections.
 
 ## Development
 
